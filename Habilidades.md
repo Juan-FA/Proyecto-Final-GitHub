@@ -5,3 +5,4 @@
 
 #Habilidades Blandas
 - Trabajo en equipo
+- Facilidad al hablar en público
